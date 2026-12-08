@@ -1,0 +1,9 @@
+{
+  "name": "verifiable-outcomes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Escrow-and-audit protocol for pay-per-outcome AI agents, deployed on Arbitrum One (CBS Blockchain & Cryptocurrencies final project)",
+  "scripts": { "compile": "node test/compile.js" },
+  "license": "MIT",
+  "dependencies": { "@openzeppelin/contracts": "5.6.1", "solc": "0.8.26" }
+}
